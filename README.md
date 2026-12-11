@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Amechi Ogbonna
 
-<!--
-**Jonathanogbonna/Jonathanogbonna** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### AI Engineer | Python Developer | Cybersecurity
 
-Here are some ideas to get you started:
+I'm passionate about building practical AI applications and exploring how intelligent systems can solve real-world problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm currently developing my skills in AI Engineering, with a focus on Retrieval-Augmented Generation (RAG), Agentic AI and Python.
+
+### Technical Skills
+- **Languages:** Python, JavaScript
+- **AI Engineering:** RAG, LangChain, AI Agents
+- **Tools:** Git, GitHub, VS Code, Ollama, FAISS
+- **Interests:** Agentic AI, AI Security, Cybersecurity
+
+### Featured Projects
+- [AI Engineering – RAG Application](https://github.com/Jonathanogbonna/Ai-engineering)
+- [Agentic AI Assistant](https://github.com/Jonathanogbonna/agentic-ai-assistant)
+- [Cybersecurity Portfolio](https://github.com/Jonathanogbonna)
+
+### Writing
+I share my learning and projects on [Medium](https://medium.com/@AmechiOgbonna).
+
+### Connect
+- [GitHub](https://github.com/Jonathanogbonna)
+- [LinkedIn](https://www.linkedin.com/)
+
